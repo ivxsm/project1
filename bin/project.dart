@@ -14,4 +14,7 @@ class Person {
   void printname (){
     print("my name is $name and he is $age ");
   }
+   void printage (){
+    print("my name is $name and he is $age ");
+  }
 }
