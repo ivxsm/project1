@@ -6,6 +6,8 @@ void main() {
 
 
 class Person {
-  String? name ;
-  String? age ; 
+  final String name ;
+  final String? age ; 
+  Person({required this.name, this.age});
+  
 }
